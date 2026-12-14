@@ -16,7 +16,7 @@ from docx.shared import Pt, Cm
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml.ns import qn
 
-D = os.path.dirname(os.path.abspath(__file__))
+D = r"C:\Users\wgd06\DoubaoWork\chats\2026-12-02\new-chat"
 OUT = os.path.join(D, "审稿意见逐条回复_v6.docx")
 
 
@@ -747,13 +747,17 @@ items5 = [
      "The footnote now explains the apparent discrepancy between the 87 "
      "patients of Table 2 and the 71 of the naive analysis."),
     ("软实力 3：匿名代码仓库与 Cover Letter 三板斧",
-     "稿件中仍保留 [anonymous repository link to be supplied] 占位符，"
-     "需作者在投稿前上传脱敏 SQL 与 Python 脚本并填入真实链接"
-     "（OSF 或 Anonymous GitHub）。Cover Letter 三个独特贡献已拟定，"
-     "见本回复末尾。",
-     "The placeholder remains pending a real repository link. The three "
-     "distinctive contributions for the cover letter are drafted at the end "
-     "of this response."),
+     "已建立 Anonymous GitHub 匿名代码仓库："
+     "https://anonymous.4open.science/r/ugib-early-endoscopy-tte-A350/。"
+     "仓库仅包含脱敏后的 SQL、Python、README 与 requirements.txt，"
+     "不含 eICU/MIMIC-IV 原始表、患者级中间数据或示例记录；"
+     "投稿期供审稿人匿名访问，录用后可将同一代码快照归档至 Zenodo 并获取 DOI。"
+     "Cover Letter 三个独特贡献已拟定，见本回复末尾。",
+     "An anonymized code-only repository is available at "
+     "https://anonymous.4open.science/r/ugib-early-endoscopy-tte-A350/. "
+     "It contains no source tables, patient-level extracts, or example rows. "
+     "The three distinctive contributions for the cover letter are drafted at "
+     "the end of this response."),
 ]
 for t, c, e in items5:
     item(t)

@@ -21,7 +21,7 @@ from docx.enum.table import WD_TABLE_ALIGNMENT
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
-D = os.path.dirname(os.path.abspath(__file__))
+D = r"C:\Users\wgd06\DoubaoWork\chats\2026-12-02\new-chat"
 OUT = os.path.join(D, "UGIB内镜时机_投稿稿v6_终稿.docx")
 THR = 12
 
@@ -373,7 +373,7 @@ para("Ethics approval: Exempt; both databases are de-identified and publicly "
 para("Trial registration: Not prospectively registered", space_after=2)
 para("Protocol and analysis code: The SQL scripts that build both cohorts and "
      "the Python scripts that reproduce every estimate in this manuscript are "
-     "available for peer review at [anonymous repository link to be supplied].",
+     "available for peer review at https://anonymous.4open.science/r/ugib-early-endoscopy-tte-A350/.",
      space_after=2)
 
 pagebreak()
@@ -1325,7 +1325,7 @@ para("Data availability. The eICU Collaborative Research Database and "
 para("Code availability. The SQL scripts used to build both cohorts and the "
      "Python scripts used for all analyses, including the bootstrap, the "
      "entropy balancing and the multiple imputation, are available at "
-     "[anonymous repository link to be supplied].")
+     "https://anonymous.4open.science/r/ugib-early-endoscopy-tte-A350/.")
 para("Author contributions. [To be supplied.]")
 para("Acknowledgements. [To be supplied.]")
 
